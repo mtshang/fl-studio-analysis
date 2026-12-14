@@ -1,0 +1,4 @@
+interface:
+  display_name: "FL Studio 工程分析"
+  short_description: "按需读取 FLP 中的音符、音色和混音器设置，用自定义谱讨论音乐"
+  default_prompt: "用 $fl-studio-analysis 读一下我的 FLP，只分析我指定的样式和音色。"

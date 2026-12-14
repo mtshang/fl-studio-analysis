@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.flp
+*.fst
+*.sf2
+*.sf3
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.mid
+*.midi
+*.zip
+.DS_Store
+Thumbs.db
